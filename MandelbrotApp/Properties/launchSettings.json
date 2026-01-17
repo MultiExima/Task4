@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "MandelbrotApp": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\bin\Debug\net8.0-windows\MandelbrotApp.exe
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\bin\Debug\net8.0-windows\MandelbrotApp.deps.json
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\bin\Debug\net8.0-windows\MandelbrotApp.runtimeconfig.json
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\bin\Debug\net8.0-windows\MandelbrotApp.dll
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\bin\Debug\net8.0-windows\MandelbrotApp.pdb
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.Form1.resources
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.csproj.GenerateResource.cache
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.AssemblyInfoInputs.cache
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.AssemblyInfo.cs
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.dll
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\refint\MandelbrotApp.dll
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.pdb
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\MandelbrotApp.genruntimeconfig.cache
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\obj\Debug\net8.0-windows\ref\MandelbrotApp.dll
+C:\Users\user\Documents\ITMO\ЯПы\MandelbrotApp\MandelbrotApp\bin\Debug\net8.0-windows\mandelbrot.dll
